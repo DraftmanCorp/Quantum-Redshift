@@ -35,3 +35,28 @@ Quantum RedCompShift is an unofficial, non-commercial fan project. It is not aff
 All original game assets, trademarks, and intellectual property remain the property of their respective owners.
 This project focuses on recompiling the original game code. It does not claim ownership of the original game or its content.
 You must provide your own legally obtained copy of Quantum Redshift.
+
+🙏 Credits & Acknowledgements
+
+🎮 Original Game
+Special thanks to the original creators of Quantum Redshift (2002):
+- Curly Monsters Ltd. — Original game development.
+- Microsoft Game Studios — Original game publisher.
+Quantum Redshift and all associated game assets, characters, trademarks, and intellectual property belong to their respective rights holders.
+
+🛠️ Technology & Third-Party Software
+This project makes use of the following third-party technologies and open-source software:
+- Xbox XBE Recomp — Xbox executable static recompilation technology.
+- SDL — Cross-platform development library.
+- Dear ImGui — Immediate-mode graphical user interface.
+- toml++ — TOML configuration file parser.
+- LLVM — Compiler infrastructure.
+- DirectX Shader Compiler (DXC) — Shader compilation infrastructure.
+We are grateful to the developers and contributors of these projects for making their work available to the community.
+
+❤️ Community & Preservation
+This project would not be possible without the work of the developers who created the original game and the open-source community whose tools make game preservation and recompilation possible. Quantum RedCompShift is an independent fan-made preservation project, created to help keep a classic Xbox racing game accessible on modern Windows systems.
+
+⚖️ Copyright & Trademarks
+All trademarks, copyrights, and intellectual property related to Quantum Redshift remain the property of their respective owners.
+Third-party software remains subject to its own licenses and copyright notices. See THIRD_PARTY.txt for additional licensing information.
