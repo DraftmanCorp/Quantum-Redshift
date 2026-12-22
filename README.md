@@ -29,6 +29,15 @@ The original game code has been successfully recompiled (33 files), and the Wind
 - A Windows PC.
 - A legally obtained copy of the original Xbox version of Quantum Redshift.
 - The original game files required by the recompilation process.
+- 
+💻 Build without sdk/ and generated/
+This repository does not include `sdk/` (third-party Xbox XBE Recomp SDK)
+and `generated/` (code derived from the game).
+To build:
+1. Get the Xbox XBE Recomp SDK and put it in `sdk/`.
+2. Put your legal copy of `default.xbe` in `assets/` (local junction).
+3. Run `xbe_recomp` to generate the `generated/` folder.
+4. Run `build.bat` (or use CMake).
 
 ⚖️ Disclaimer
 Quantum RedCompShift is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by, or associated with Microsoft, Curly Monsters Ltd., or any of the original game's rights holders.
