@@ -7,7 +7,7 @@ Originally developed by Curly Monsters Ltd. and published by Microsoft Game Stud
 This project uses Xbox XBE Recomp (TGP482) to recompile the original game code for Windows, with a modern runtime built around Direct3D 12 and XAudio2.
 The goal is to preserve the original game experience while providing modern PC functionality, configurable graphics settings, and a dedicated launcher.
 
-###🚀 Features
+🚀 Features
 - Xbox-to-Windows Recompilation: Recompilation of the original Xbox game executable.
 - Direct3D 12 Rendering: Modern graphics runtime for Windows.
 - XAudio2 Audio: Windows audio backend.
@@ -21,16 +21,16 @@ The goal is to preserve the original game experience while providing modern PC f
 - Multilingual Interface: Launcher and game language selection (English, Italian, French, German, and Spanish).
 - GitHub Update Checking: Built-in launcher update checker.
 
-###🛠️ Current Development Status
+🛠️ Current Development Status
 Quantum RedCompShift is an early-stage project under active development.
 The original game code has been successfully recompiled (33 files), and the Windows runtime can launch the game, pass the initial loading stages, and reach an actual race. Core compatibility work is ongoing. Not all original game functionality and features have been verified or fully implemented yet.
 
-###📋 Requirements
+📋 Requirements
 - A Windows PC.
 - A legally obtained copy of the original Xbox version of Quantum Redshift.
 - The original game files required by the recompilation process.
 
-###⚖️ Disclaimer
+⚖️ Disclaimer
 Quantum RedCompShift is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by, or associated with Microsoft, Curly Monsters Ltd., or any of the original game's rights holders.
 All original game assets, trademarks, and intellectual property remain the property of their respective owners.
 This project focuses on recompiling the original game code. It does not claim ownership of the original game or its content.
