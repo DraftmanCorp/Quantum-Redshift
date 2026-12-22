@@ -37,8 +37,6 @@ This project focuses on recompiling the original game code. It does not claim ow
 You must provide your own legally obtained copy of Quantum Redshift.
 
 🙏 Credits & Acknowledgements
-
-🎮 Original Game
 Special thanks to the original creators of Quantum Redshift (2002):
 - Curly Monsters Ltd. — Original game development.
 - Microsoft Game Studios — Original game publisher.
