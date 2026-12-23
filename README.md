@@ -5,8 +5,9 @@ The goal is to preserve the original game experience while providing modern PC f
   <img src="https://github.com/DraftmanCorp/Quantum-Redshift/blob/main/1.png?raw=true" alt="Sublime's custom image"/>
 </p>
 
+### AVATARS REMAPPED
 <p align="center">
-  <img src="https://github.com/DraftmanCorp/Quantum-Redshift/blob/main/2.png?raw=true" alt="Sublime's custom image"/>
+  <img src="https://github.com/DraftmanCorp/Quantum-Redshift/blob/main/Remapping 1.png?raw=true" alt="Sublime's custom image"/>
 </p>
 
 🚀 Features
