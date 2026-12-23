@@ -2,10 +2,18 @@
   <img src="https://github.com/DraftmanCorp/Quantum-Redshift/blob/main/Title_mini.png?raw=true" alt="Sublime's custom image"/>
 </p>
 
-"Quantum RedCompShift" is an unofficial project aiming to bring "Quantum Redshift", the futuristic Xbox racing game originally released in 2002, to Windows through static recompilation of its original Xbox executable.
+"Quantum RedCompShift" is an unofficial project aiming to bring "Quantum Redshift", the futuristic Xbox racing game originally released in 2002, to Windows through static recompilation of its original Xbox executable with a fresh new HD texture pack (in progress).
 Originally developed by Curly Monsters Ltd. and published by Microsoft Game Studios, Quantum Redshift is a futuristic combat racing game that deserves to remain accessible on modern hardware.
 This project uses Xbox XBE Recomp (TGP482) to recompile the original game code for Windows, with a modern runtime built around Direct3D 12 and XAudio2.
 The goal is to preserve the original game experience while providing modern PC functionality, configurable graphics settings, and a dedicated launcher.
+
+<p align="center">
+  <img src="https://github.com/DraftmanCorp/Quantum-Redshift/blob/main/1.png?raw=true" alt="Sublime's custom image"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/DraftmanCorp/Quantum-Redshift/blob/main/2.png?raw=true" alt="Sublime's custom image"/>
+</p>
 
 🚀 Features
 - Xbox-to-Windows Recompilation: Recompilation of the original Xbox game executable.
