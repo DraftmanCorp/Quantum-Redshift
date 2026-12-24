@@ -2,7 +2,35 @@
 The goal is to preserve the original game experience while providing modern PC functionality, configurable graphics settings, new textures and a dedicated launcher.
 
 <p align="center">
-  <img src="https://github.com/DraftmanCorp/Quantum-Redshift/blob/main/1.png?raw=true" alt="Sublime's custom image"/>
+  <a href="https://draftmancorp.github.io/Quantum-Redshift/" target="_blank">
+    <img src="https://github.com/DraftmanCorp/Quantum-Redshift/blob/main/docs/images/adm.jpg?raw=true"
+         alt="Quantum RedCompShift - Texture Comparison"
+         width="800"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://draftmancorp.github.io/Quantum-Redshift/" target="_blank">
+    <img src="https://github.com/DraftmanCorp/Quantum-Redshift/blob/main/docs/images/marcus.jpg?raw=true"
+         alt="Quantum RedCompShift - Texture Comparison"
+         width="800"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://draftmancorp.github.io/Quantum-Redshift/" target="_blank">
+    <img src="https://github.com/DraftmanCorp/Quantum-Redshift/blob/main/docs/images/vladimir.jpg?raw=true"
+         alt="Quantum RedCompShift - Texture Comparison"
+         width="800"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://draftmancorp.github.io/Quantum-Redshift/" target="_blank">
+    <img src="https://github.com/DraftmanCorp/Quantum-Redshift/blob/main/docs/images/jordan.jpg?raw=true"
+         alt="Quantum RedCompShift - Texture Comparison"
+         width="800"/>
+  </a>
 </p>
 
 ### AVATARS REMAPPED
