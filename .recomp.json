@@ -1,0 +1,28 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Quantum Redshift",
+  "wikidata": "Q3927068",
+  "system": "Xbox",
+  "type": "recomp",
+  "toolchain": "Xboxxberecomp",
+  "approach": "Static recompilation of the original Xbox executable, with a Direct3D 12 and XAudio2 runtime",
+  "project": "Quantum RedCompShift",
+  "status": "in-progress",
+  "targets": ["Windows"],
+  "original": {
+    "region": "USA",
+    "sha1": "d4851317df9d0dc1793d9035f8f43b7f59f87cdf"
+  },
+  "maintainers": [
+    { "name": "DraftmanCorp", "link": "https://github.com/DraftmanCorp" }
+  ],
+  "launchers": [
+    { "path": "recomplauncher.json", "in": "repo", "format": "recomplauncher" },
+    { "path": "recomplauncher.json", "in": "release", "format": "recomplauncher" }
+  ],
+  "help": [
+    "Testing on other Windows PCs, GPUs and controllers",
+    "Gameplay testing and bug reports"
+  ],
+  "notes": "Early-stage project under active development. The recompiled game code runs on Windows with Direct3D 12 and XAudio2: it launches, passes the loading stages and reaches a race. Core compatibility work is ongoing; not all original game functions are verified yet. The launcher handles game setup, recompilation and settings. Input remapping, an in-game settings overlay and texture dump/replacement are included."
+}
