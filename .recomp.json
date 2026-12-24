@@ -7,7 +7,7 @@
   "toolchain": "Xboxxberecomp",
   "approach": "Static recompilation of the original Xbox executable, with a Direct3D 12 and XAudio2 runtime",
   "project": "Quantum RedCompShift",
-  "status": "playable",
+  "status": "released",
   "targets": ["Windows"],
   "original": {
     "region": "USA",
