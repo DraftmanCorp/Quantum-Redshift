@@ -1,4 +1,4 @@
-# Quantum RedCompShift
+## Quantum Redshift Recompiled
 An unofficial, independent PC recompilation project aiming to bring *Quantum Redshift*, the futuristic Xbox racing game originally released in 2002, to modern Windows systems through static recompilation of its original Xbox executable.
 The project also includes work on a new HD texture pack (currently in progress), with the goal of preserving the original game experience while introducing modern PC functionality, configurable graphics settings, enhanced textures and a dedicated launcher.
 
@@ -11,7 +11,7 @@ I sincerely hope that the original developers and rights holders will understand
 <p align="center">
   <a href="https://draftmancorp.github.io/Quantum-Redshift-Recompiled/" target="_blank">
     <img src="https://github.com/DraftmanCorp/Quantum-Redshift/blob/main/docs/images/adm.jpg?raw=true"
-         alt="Quantum RedCompShift - Texture Comparison"
+         alt="Quantum Redshift Recompiled - Texture Comparison"
          width="800"/>
   </a>
 </p>
@@ -19,14 +19,14 @@ I sincerely hope that the original developers and rights holders will understand
 <p align="center">
   <a href="https://draftmancorp.github.io/Quantum-Redshift-Recompiled/" target="_blank">
     <img src="https://github.com/DraftmanCorp/Quantum-Redshift/blob/main/docs/images/marcus.jpg?raw=true"
-         alt="Quantum RedCompShift - Texture Comparison"
+         alt="Quantum Redshift Recompiled - Texture Comparison"
          width="800"/>
   </a>
 </p>
 
-### AVATARS REMAPPED
+## AVATARS REMAPPED
 <p align="center">
-  <img src="https://github.com/DraftmanCorp/Quantum-Redshift/blob/main/Remapping 1.png?raw=true" alt="Quantum RedCompShift - Remapped Avatars"/>
+  <img src="https://github.com/DraftmanCorp/Quantum-Redshift/blob/main/Remapping 1.png?raw=true" alt="Quantum Redshift Recompiled - Remapped Avatars"/>
 </p>
 
 ## 🚀 Features
@@ -44,7 +44,7 @@ I sincerely hope that the original developers and rights holders will understand
 - **GitHub Update Checking:** Built-in launcher update checker.
 
 ## 🛠️ Current Development Status
-Quantum RedCompShift is an early-stage independent project under active development.
+Quantum Redshift Recompiled is an early-stage independent project under active development.
 The original executable has been successfully processed through the recompilation toolchain, with 33 files recompiled. The Windows runtime can launch the game, pass the initial loading stages and reach an actual race.
 Core compatibility work is ongoing. Not all original game functionality and features have been verified or fully implemented yet.
 The HD texture remapping project is also in progress, with the aim of improving selected original textures while respecting the visual identity of the original game.
@@ -68,11 +68,11 @@ To build:
 No original game executable, disc image, disc dump or proprietary game assets are distributed through this repository.
 
 <p align="center">
-  <img src="https://github.com/DraftmanCorp/Quantum-Redshift/blob/main/Title_mini.png?raw=true" alt="Quantum RedCompShift"/>
+  <img src="https://github.com/DraftmanCorp/Quantum-Redshift/blob/main/Title_mini.png?raw=true" alt="Quantum Redshift Recompiled"/>
 </p>
 
 ## ⚖️ Disclaimer
-Quantum RedCompShift is an unofficial, independent, non-commercial and hobbyist PC recompilation project.
+Quantum Redshift Recompiled is an unofficial, independent, non-commercial and hobbyist PC recompilation project.
 It is not affiliated with, endorsed by, sponsored by or associated with Microsoft, Curly Monsters Ltd., Microsoft Game Studios or any other original developers, publishers or rights holders.
 All original game code, assets, characters, audiovisual materials, trademarks, names and associated intellectual property remain the property of their respective owners.
 This project focuses on independent technical work involving the recompilation of the original Xbox executable and the development of a compatible Windows runtime. It does not claim ownership of the original game or any of its proprietary content.
